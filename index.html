@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Dad 🎉</title>
+<link rel="stylesheet" href="style.css">
+<script src="jquery.min.js"></script>
+<script>
+    $(document).ready(function(){
+        $("#test").click(function(){
+            $(".cake,.cake2,.cake3").slideToggle();
+        });
+    });
+</script>
+</head>
+
+<body>
+    <center>
+    <div class="main">
+        <h1>🎉 Happy Birthday Dad 🎉</h1>
+        <br/><br/><br/><br/>
+        <div class="cake3">
+            <div class="candles">
+                <div class="candle"><div class="flame"></div></div>
+                <div class="candle"><div class="flame"></div></div>
+                <div class="candle"><div class="flame"></div></div>
+            </div>
+        </div>
+        <div class="cake2"></div>
+        <div class="cake"></div>
+
+<br/>
+<button id="test" onclick="toggleCandles()">Light / Blow Candles 🎂</button>
+</div>
+</center>
+<audio id="song" src="birthday.mp3"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>

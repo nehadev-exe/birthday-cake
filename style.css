@@ -1,0 +1,101 @@
+body {
+   
+}
+
+
+h1 {
+    color: #f3f4f0;
+    font-size: 2rem;
+}
+
+.main{
+    margin: 0px;
+    padding: 20px;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(#6dc2dc, #63a7db);
+    max-width: 600px;
+    width: auto;
+}
+
+.cake {
+    width: 90%;
+    max-width: 300px;
+    height: 50px;
+    background: #ffb703;
+    margin: 1px auto;
+    border-radius: 15px;
+    position: relative;
+    display: none;
+}
+.cake2 {
+    width: 90%;
+    max-width: 200px;
+    height: 50px;
+    background: #ffb703;
+    margin: 1px auto;
+    border-radius: 15px;
+    position: relative;
+    display: none;
+}
+
+.cake3 {
+    width: 90%;
+    max-width: 100px;
+    height: 50px;
+    background: #ffb703;
+    margin: 1px auto;
+    border-radius: 15px;
+    position: relative;
+    display: none;
+}
+
+.candles {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    position: absolute;
+    top: -45px;
+    width: 100%;
+}
+
+.candle {
+    width: 18px;
+    height: 45px;
+    background: white;
+    border-radius: 5px;
+    position: relative;
+}
+
+.flame {
+    width: 14px;
+    height: 22px;
+    background: orange;
+    border-radius: 50%;
+    position: absolute;
+    top: -22px;
+    left: 2px;
+    display: none;
+    box-shadow: 0 0 20px red;
+    animation: flicker 0.25s infinite;
+}
+
+@keyframes flicker {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+button {
+    padding: 14px 25px;
+    font-size: 1rem;
+    background: #5575d6;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.95);
+}
